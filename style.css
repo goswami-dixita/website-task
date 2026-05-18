@@ -1,0 +1,197 @@
+*{
+    margin: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+.web-bg-img{
+    background-image: url("ChatGPT\ Image\ May\ 17\,\ 2026\,\ 07_53_47\ PM.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.nav-para1{
+    color: white;
+    font-size: 19px;
+    font-weight: 500;
+}
+.nav-links{
+    color: white;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 18px;
+}
+.nav-btn{
+    color: white;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 18px;
+    background-color: rgba(240, 248, 255, 0.189);
+    border: 1px solid white;
+    height: 45px;
+    padding: 0px 15px 0px 15px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    width: 100%;
+}
+.link-btn-div{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.bg-img-div-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80%;
+    text-align: center;
+}
+.bg-para1{
+    font-size: 100px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+}
+.bg-para2{
+    font-size: 20px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 600;
+}
+.bg-para3{
+    border: 2px solid white;
+    width: 20px;
+}
+.parent-bg-para3{
+    display: flex;
+    justify-content: center;
+}
+.articles-section{
+    width: 100%;
+    background-color: #F5F7F6;
+    padding: 100px;
+    margin-top: 20px;
+}
+.articles-para1{
+    text-transform: uppercase;
+    color: black;
+    font-weight: 500;
+    text-align: center;
+    font-size: 50px;
+}
+.parent-articles-underline{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.articles-underline{
+    border: 2px solid black;
+    width: 50px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 0px 100px 100px 100px;
+    gap: 20px;
+}
+.card1{
+    text-align: center;
+    box-shadow: 5px 8px 20px rgba(0, 0, 0, 0.153);
+    padding-bottom: 100px;
+    /* border: 1px solid black; */
+    margin-top: 30px;
+}
+.card-img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-left: -0px;
+    margin-top: -0px;
+}
+.card-para1{
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 30px;
+}
+.card-line{
+    margin-top: 30px;
+}
+.about-img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cove10;
+}
+.about-div{
+    display: flex;
+
+}
+.about-div-child{
+    width: 50%;
+}
+.about-child1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+.about-para{
+    text-align: center;
+    margin-top: 50px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.subscribe-div{
+    padding: 100px;
+    background-color: #F5F7F6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.subscribe-para1{
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 50px;
+}
+.subscribe-para2{
+    margin: 0px;
+}
+.input-subscribe{
+    padding: 10px 50px 10px 50px;
+    border: 1px solid white;
+    background-color: white;
+    font-weight: 400;
+    font-size: 18px;
+}
+.form-btn{
+    text-transform: uppercase;
+    padding: 5px 15px 5px 15px;
+    background-color: #F5F7F6;
+    border: 1px solid black;
+    font-size: 18px;
+    margin-top: 20px;
+}
+.social-icons{
+    font-size: 20px;
+}
+.social-icons-parent{
+    display: flex;
+}
+.sections{
+    display: flex;
+}
+.section-link{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+.foot-content{
+    display: flex;
+    justify-content: space-between;
+    margin: 100px;
+}
